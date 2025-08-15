@@ -16,13 +16,13 @@ document.getElementById("formIMC").addEventListener("submit", function(event) {
 
     if (imc < 18.5) {
         clasificacion = "Peso bajo";
-        recomendacion = "Aumenta tu ingesta calórica y consulta a un nutricionista.";
+        recomendacion = "Incluye más proteínas y carbohidratos saludables en tu dieta. Considera una evaluación médica para descartar deficiencias nutricionales";
     } else if (imc >= 18.5 && imc <= 24.9) {
         clasificacion = "Peso normal";
-        recomendacion = "Mantén tu dieta balanceada y actividad física.";
+        recomendacion = "Mantén una alimentación balanceada, hidrátate bien y realiza actividad física regular para conservar tu estado de salud.";
     } else {
         clasificacion = "Sobrepeso";
-        recomendacion = "Reduce alimentos ultraprocesados y haz ejercicio regular.";
+        recomendacion = "Incrementa tu consumo de frutas, verduras y fibra. Realiza ejercicio cardiovascular y de fuerza al menos 3 veces por semana.";
     }
 
     document.getElementById("resultado").innerHTML = `
